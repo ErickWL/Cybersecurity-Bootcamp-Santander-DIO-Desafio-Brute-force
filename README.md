@@ -54,7 +54,7 @@ Projeto prático desenvolvido para o **Bootcamp Santander - Cibersegurança do Z
 
 Captura reunindo a validação dos três cenários no Metasploitable 2 (`192.168.56.102`):
 
-![Evidências de SMB, DVWA e FTP](images/evidencias-gerais.jpg)
+![Evidências de SMB, DVWA e FTP](images/evidencias-gerais.png)
 
 * **Esquerda:** enumeração autenticada de compartilhamentos SMB via `smbclient`.
 * **Superior direito:** sessão autenticada no painel do DVWA.
